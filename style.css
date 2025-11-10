@@ -1,0 +1,28 @@
+.text1 {
+    color: blue;
+    font-size: 30px;
+}
+
+.p1 {
+    color: red;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+    text-decoration: overline;
+    text-transform: capitalize;
+}
+
+h3 {
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+h4 {
+    text-decoration: line-through;
+    text-transform: lowercase;
+}
+
+h5 {
+    text-decoration: underline overline line-through;
+}
